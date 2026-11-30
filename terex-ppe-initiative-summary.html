@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZDVEEHR98"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5ZDVEEHR98');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terex: Supervisor PPE Initiative Summary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andada+Pro:wght@400;500&family=Sen:wght@400;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-paper: 253 252 250;
+    --color-surface: 255 255 255;
+    --color-ink: 28 42 56;
+    --color-muted-ink: 74 88 104;
+    --color-accent: 232 77 40;
+    --color-success: 72 114 76;
+    --color-cool-grey: 154 166 176;
+    --color-light-grey: 200 205 210;
+    --color-pale-grey: 235 229 220;
+    --color-warm-line: 197 187 166;
+    --badge-bg: 28 42 56;
+    --badge-ink: 253 252 250;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --color-paper: 22 27 33;
+      --color-surface: 31 38 46;
+      --color-ink: 236 232 225;
+      --color-muted-ink: 170 178 188;
+      --color-accent: 240 104 70;
+      --color-success: 126 176 131;
+      --color-cool-grey: 120 130 140;
+      --color-light-grey: 84 92 102;
+      --color-pale-grey: 52 60 70;
+      --color-warm-line: 78 84 92;
+      --badge-bg: 236 232 225;
+      --badge-ink: 22 27 33;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: rgb(var(--color-paper));
+    color: rgb(var(--color-ink));
+    font-family: 'Sen', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: rgb(var(--color-accent)); color: rgb(var(--color-paper)); }
+  h1, h2 { font-family: 'Andada Pro', Georgia, serif; font-weight: 400; }
+  .mono { font-family: 'Geist Mono', ui-monospace, monospace; }
+
+  .page { max-width: 1440px; margin: 0 auto; padding: 44px 56px 36px; }
+
+  /* Header */
+  header { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .badge {
+    background: rgb(var(--badge-bg)); color: rgb(var(--badge-ink));
+    font-weight: 800; font-size: 22px; letter-spacing: 0.04em;
+    padding: 6px 14px; border-radius: 4px;
+  }
+  h1 { font-size: 46px; line-height: 1.1; letter-spacing: -0.01em; color: rgb(var(--color-muted-ink)); }
+  .scope {
+    margin-top: 12px; font-size: 14px; color: rgb(var(--color-muted-ink));
+    letter-spacing: 0.02em;
+  }
+
+  /* Columns */
+  .cols {
+    display: grid; grid-template-columns: 1fr 1fr 1.5fr;
+    margin-top: 48px;
+  }
+  .col { padding: 4px 40px 8px; border-left: 1px solid rgb(var(--color-pale-grey)); }
+  .col:first-child { padding-left: 0; border-left: 0; }
+  .col:last-child { padding-right: 0; }
+  .label {
+    font-family: 'Geist Mono', ui-monospace, monospace; font-weight: 500;
+    font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+  }
+  h2 { font-size: 31px; line-height: 1.22; margin: 34px 0 30px; }
+
+  /* Problem */
+  .issues { list-style: none; display: grid; gap: 22px; }
+  .issues li { display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 18px; line-height: 1.5; }
+  .issues svg { width: 22px; height: 22px; margin-top: 3px; color: rgb(var(--color-accent)); }
+  .note { margin-top: 28px; font-size: 14px; color: rgb(var(--color-muted-ink)); }
+
+  /* Solution */
+  .steps { display: grid; gap: 14px; }
+  .step {
+    background: rgb(var(--color-surface)); border-radius: 12px;
+    padding: 18px 20px; display: grid; grid-template-columns: 30px 1fr; gap: 10px;
+    box-shadow: 0 1px 3px rgb(96 80 50 / 0.07);
+  }
+  .step .n { font-family: 'Geist Mono', ui-monospace, monospace; font-weight: 500; font-size: 13px; color: rgb(var(--color-accent)); padding-top: 4px; }
+  .step .t { font-size: 18px; line-height: 1.35; }
+  .step .d { font-size: 14px; color: rgb(var(--color-muted-ink)); margin-top: 5px; }
+
+  /* Results */
+  .results h2 { margin-bottom: 22px; }
+  .headline { display: flex; align-items: flex-end; gap: 22px; flex-wrap: wrap; }
+  .shift { font-family: 'Andada Pro', Georgia, serif; font-size: 68px; line-height: 0.95; white-space: nowrap; }
+  .shift .from { color: rgb(var(--color-cool-grey)); }
+  .shift .arrow { color: rgb(var(--color-cool-grey)); font-size: 44px; padding: 0 6px; position: relative; top: -6px; }
+  .shift .to { color: rgb(var(--color-success)); }
+  .headline p { font-size: 15px; color: rgb(var(--color-muted-ink)); max-width: 250px; padding-bottom: 6px; }
+  .headline p b { color: rgb(var(--color-ink)); font-weight: 700; }
+
+  .panel {
+    background: rgb(var(--color-surface)); border-radius: 16px;
+    padding: 22px 24px 20px; margin-top: 26px;
+    box-shadow: 0 1px 3px rgb(96 80 50 / 0.07);
+  }
+  .panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .panel-head .ttl { font-weight: 700; font-size: 16px; }
+  .legend { display: flex; gap: 16px; font-size: 13px; color: rgb(var(--color-muted-ink)); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+  .dot.before { background: rgb(var(--color-surface)); border: 2px solid rgb(var(--color-cool-grey)); }
+  .dot.after { background: rgb(var(--color-success)); }
+
+  .rows { margin-top: 14px; }
+  .row { display: grid; grid-template-columns: 1fr 96px; column-gap: 18px; padding: 11px 0 12px; border-top: 1px solid rgb(var(--color-pale-grey)); }
+  .row .name { font-size: 15.5px; }
+  .row .vals { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13.5px; text-align: right; white-space: nowrap; color: rgb(var(--color-muted-ink)); }
+  .row .vals b { color: rgb(var(--color-success)); font-weight: 500; }
+  .track { grid-column: 1 / -1; position: relative; height: 12px; margin-top: 9px; border-radius: 6px; background: rgb(var(--color-pale-grey) / 0.6); }
+  .track .gain { position: absolute; top: 3px; height: 6px; border-radius: 3px; background: rgb(var(--color-success) / 0.45); }
+  .track .dot { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 14px; height: 14px; }
+  .scale { display: flex; justify-content: space-between; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px; color: rgb(var(--color-cool-grey)); margin-top: 2px; }
+
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 24px; }
+  .fact { padding: 0 18px; border-left: 1px solid rgb(var(--color-pale-grey)); }
+  .fact:first-child { padding-left: 0; border-left: 0; }
+  .fact .num { font-family: 'Andada Pro', Georgia, serif; font-size: 34px; line-height: 1.1; }
+  .fact .cap { font-size: 13.5px; color: rgb(var(--color-muted-ink)); margin-top: 4px; line-height: 1.4; }
+
+  blockquote { margin-top: 24px; padding-left: 16px; border-left: 3px solid rgb(var(--color-accent)); font-size: 16px; line-height: 1.45; }
+  blockquote cite { display: block; margin-top: 6px; font-style: normal; font-size: 13px; color: rgb(var(--color-muted-ink)); }
+
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid rgb(var(--color-pale-grey)); font-size: 12.5px; line-height: 1.55; color: rgb(var(--color-muted-ink)); }
+
+  @media (max-width: 1100px) {
+    .page { padding: 28px 22px; }
+    h1 { font-size: 34px; }
+    .cols { grid-template-columns: 1fr; margin-top: 28px; }
+    .col, .col:first-child, .col:last-child { padding: 28px 0 8px; border-left: 0; border-top: 1px solid rgb(var(--color-pale-grey)); }
+    .col:first-child { border-top: 0; padding-top: 0; }
+    h2 { margin: 18px 0 20px; }
+    .shift { font-size: 54px; }
+  }
+  @media (max-width: 520px) {
+    .facts { grid-template-columns: 1fr; gap: 16px; }
+    .fact, .fact:first-child { padding: 0; border-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <span class="badge">TEREX</span>
+    <h1>Supervisor PPE initiative</h1>
+  </header>
+  <p class="scope">Specialty and recreational vehicle manufacturing &nbsp;·&nbsp; 43 supervisors and production leads &nbsp;·&nbsp; 8 business units &nbsp;·&nbsp; 2026</p>
+
+  <div class="cols">
+
+    <!-- PROBLEM -->
+    <section class="col">
+      <div class="label">The problem</div>
+      <h2>PPE rules were in place. Use on the floor was inconsistent.</h2>
+      <ul class="issues">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><circle cx="12" cy="16.8" r="0.6" fill="currentColor"/></svg>
+          <span>Workers skipped task-specific PPE (face shields, bump caps, cut-resistant gloves) on quick tasks.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><circle cx="12" cy="16.8" r="0.6" fill="currentColor"/></svg>
+          <span>Supervisors corrected violations, and the same violations came back.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><circle cx="12" cy="16.8" r="0.6" fill="currentColor"/></svg>
+          <span>PPE condition was not checked every shift.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v6"/><circle cx="12" cy="16.8" r="0.6" fill="currentColor"/></svg>
+          <span>Workers who wore the correct PPE were rarely recognized for it.</span>
+        </li>
+      </ul>
+      <p class="note">Before the initiative, 40 supervisors and leads rated themselves 5.7 of 10 on average across 12 PPE habits.</p>
+    </section>
+
+    <!-- SOLUTION -->
+    <section class="col">
+      <div class="label">The solution</div>
+      <h2>On-the-job activities for supervisors and leads.</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="n">01</span>
+          <div>
+            <div class="t">Setting and communicating PPE expectations</div>
+            <div class="d">State the full requirement. Tie it to a specific injury. Follow up until the gap is fixed.</div>
+          </div>
+        </div>
+        <div class="step">
+          <span class="n">02</span>
+          <div>
+            <div class="t">Modeling proper PPE habits</div>
+            <div class="d">Keep full PPE on for quick tasks. Use peer demonstrations at the morning huddle.</div>
+          </div>
+        </div>
+        <div class="step">
+          <span class="n">03</span>
+          <div>
+            <div class="t">Monitoring PPE during shifts</div>
+            <div class="d">Observe active work. Correct on the spot. Check back later to confirm the correction held.</div>
+          </div>
+        </div>
+      </div>
+      <p class="note">27 activities. A supervisor does each one during a normal shift, then reports what happened to Flint's AI coach.</p>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="col results">
+      <div class="label">The results</div>
+      <h2>Supervisors rated themselves higher on all 12 PPE habits.</h2>
+
+      <div class="headline">
+        <div class="shift"><span class="from">5.8</span><span class="arrow">→</span><span class="to">7.5</span></div>
+        <p><b>Average self-rating, of 10,</b> before and after. 23 supervisors and leads completed both surveys.</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="ttl">The four problems, before and after</span>
+          <span class="legend"><span><i class="dot before"></i>Before</span><span><i class="dot after"></i>After</span></span>
+        </div>
+        <div class="rows">
+          <div class="row">
+            <span class="name">Task-specific PPE is worn on quick tasks</span>
+            <span class="vals">6.3 → <b>7.7</b></span>
+            <div class="track"><i class="gain" style="left:63%;width:14%"></i><i class="dot before" style="left:63%"></i><i class="dot after" style="left:77%"></i></div>
+          </div>
+          <div class="row">
+            <span class="name">Corrections hold. Violations do not come back</span>
+            <span class="vals">5.6 → <b>7.4</b></span>
+            <div class="track"><i class="gain" style="left:56%;width:18%"></i><i class="dot before" style="left:56%"></i><i class="dot after" style="left:74%"></i></div>
+          </div>
+          <div class="row">
+            <span class="name">PPE condition is checked every shift</span>
+            <span class="vals">5.1 → <b>7.3</b></span>
+            <div class="track"><i class="gain" style="left:51%;width:22%"></i><i class="dot before" style="left:51%"></i><i class="dot after" style="left:73%"></i></div>
+          </div>
+          <div class="row">
+            <span class="name">Correct PPE use is recognized regularly</span>
+            <span class="vals">5.2 → <b>7.2</b></span>
+            <div class="track"><i class="gain" style="left:52%;width:20%"></i><i class="dot before" style="left:52%"></i><i class="dot after" style="left:72%"></i></div>
+          </div>
+        </div>
+        <div class="scale"><span>0</span><span>5</span><span>10</span></div>
+      </div>
+
+      <div class="facts">
+        <div class="fact">
+          <div class="num">241</div>
+          <div class="cap">on-the-job activities completed by 39 supervisors and leads</div>
+        </div>
+        <div class="fact">
+          <div class="num">84%</div>
+          <div class="cap">of activity reports said the supervisor carried out the full activity (202 of 240)</div>
+        </div>
+        <div class="fact">
+          <div class="num">20 of 23</div>
+          <div class="cap">supervisors and leads rated themselves higher after than before</div>
+        </div>
+      </div>
+
+      <blockquote>
+        "don't focus on the lack of ppe during the action focus on the correction, should be a teaching moment not you are in trouble moment"
+        <cite>Production Lead, Capacity, advice to another supervisor</cite>
+      </blockquote>
+    </section>
+
+  </div>
+
+  <footer>
+    Source: Flint platform data for the Terex initiative "Build Better PPE Habits with Your Team." Activities completed May 12 to July 17, 2026. Ratings are self-reported on a 10-point scale. Before and after figures cover the 23 supervisors and leads who completed both the baseline and the follow-up survey. Flint Learning Solutions.
+  </footer>
+
+</div>
+</body>
+</html>
