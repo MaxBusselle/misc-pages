@@ -28,7 +28,7 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
 .tab-btn.active{background:#E84D28;}
 .tab-logo{height:30px;display:flex;align-items:center;justify-content:center;}
 .tab-logo svg{height:28px;width:auto;max-width:110px;}
-.tab-name{font-size:0.58rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.65);white-space:nowrap;text-align:center;line-height:1.3;}
+.tab-name{font-size:0.52rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.65);white-space:nowrap;text-align:center;line-height:1.3;}
 .tab-btn.active .tab-name{color:#fff;}
 
 /* Panels */
@@ -62,6 +62,8 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
 .card-challenge li::before{background:#E84D28;}
 .card-practices li::before{background:#1D9E75;}
 .card-outcomes li::before{background:#378ADD;}
+
+.card-grid + .panel-header{border-top:2px solid #1C2A38;}
 
 .page-footer{margin-top:32px;font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#8A8070;text-align:center;}
 </style>
@@ -138,6 +140,24 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
       <span class="tab-name">PT Freeport Indonesia</span>
     </button>
 
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-terex" onclick="showTab('terex',this)">
+      <div class="tab-logo">
+        <svg viewBox="0 0 90 32" xmlns="http://www.w3.org/2000/svg">
+          <text x="2" y="24" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#ffffff" letter-spacing="0.3">TEREX</text>
+        </svg>
+      </div>
+      <span class="tab-name">Terex</span>
+    </button>
+
+    <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-sg" onclick="showTab('sg',this)">
+      <div class="tab-logo">
+        <svg viewBox="0 0 120 32" xmlns="http://www.w3.org/2000/svg">
+          <text x="2" y="24" font-family="Arial,sans-serif" font-weight="700" font-size="14" fill="#ffffff" letter-spacing="0.2">Saint-Gobain</text>
+        </svg>
+      </div>
+      <span class="tab-name">Saint&#8209;Gobain</span>
+    </button>
+
   </div>
 
   <!-- FMI PANEL -->
@@ -178,6 +198,47 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
           <li>Safety expectations become lived routines</li>
           <li>Field conditions verified and acted on</li>
           <li>H&amp;S system functions as designed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 200 48" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="20" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.5">Freeport-</text>
+          <text x="0" y="40" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.5">McMoRan</text>
+        </svg>
+        <span class="industry-tag">Mining<br>North America &amp; Indonesia</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Effective Housekeeping</h2>
+        <p>Unorganized workspaces hinder efficiency and contribute to preventable safety incidents. Supervisors build housekeeping habits with their crews.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Disorganized work areas lead to safety incidents</li>
+          <li>Unorganized workspaces reduce efficiency</li>
+          <li>Cleanups happen after a problem, not before</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Setting and communicating clear expectations</li>
+          <li>Leading by example</li>
+          <li>Instilling an ownership mentality</li>
+          <li>Monitoring and following up</li>
+          <li>Implementing preventative measures</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Housekeeping standards defined and held</li>
+          <li>Crews own housekeeping tasks in their areas</li>
+          <li>Issues addressed before they escalate</li>
         </ul>
       </div>
     </div>
@@ -223,6 +284,82 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
         </ul>
       </div>
     </div>
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 140 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="24" fill="#ffffff" letter-spacing="-0.5">gategroup</text>
+        </svg>
+        <span class="industry-tag">Aviation Catering<br>Global</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Employee Health &amp; Safety: Spotting and Correcting Hazardous Conditions</h2>
+        <p>Team Managers pass the same hazards every day and stop noticing them. On floor walks they catch one hazard and deal with it the same shift: fix it, get the worker to fix it, or report it.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Everyday hazards stop registering</li>
+          <li>Hazards get noticed but not made safe</li>
+          <li>A report with no owner does not get acted on</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Catching a hazard on the floor walk</li>
+          <li>Reporting a hazard with what it is and where</li>
+          <li>Coaching the worker to correct it</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Hazards dealt with the same shift</li>
+          <li>Reports specific enough to act on, with a named owner</li>
+          <li>Workers correct hazards when no supervisor is present</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 140 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="24" fill="#ffffff" letter-spacing="-0.5">gategroup</text>
+        </svg>
+        <span class="industry-tag">Aviation Catering<br>Global</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Food Safety Accountability: Temperature Controls</h2>
+        <p>Supervisors verify food temperature checks and records in real time at receiving, in cold storage and at dispatch. The goal is higher internal food safety audit scores.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Temperature checks need real-time verification</li>
+          <li>Temperature records need to be complete</li>
+          <li>Internal food safety audit scores need to improve</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Verifying temperature checks at receiving</li>
+          <li>Monitoring cold storage compliance</li>
+          <li>Validating dispatch temperature controls</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Temperature checks observed as they happen</li>
+          <li>Receiving, storage and dispatch records complete</li>
+          <li>Internal food safety audit scores improve</li>
+        </ul>
+      </div>
+    </div>
   </div>
 
   <!-- PRIMEFLIGHT PANEL -->
@@ -264,6 +401,88 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
           <li>Right behaviors executed at the right moments</li>
           <li>Execution problems surface before incidents occur</li>
           <li>Incident frequency at focus airports trends down</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="18" font-family="Arial,sans-serif" font-weight="900" font-size="16" fill="#E84D28" letter-spacing="0.3">Prime</text>
+          <text x="54" y="18" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#ffffff" letter-spacing="0.3">Flight</text>
+          <text x="0" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9" fill="rgba(255,255,255,0.6)" letter-spacing="1.5">AVIATION SERVICES</text>
+        </svg>
+        <span class="industry-tag">Aviation Ground Services<br>United States</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Championing Good PPE Habits</h2>
+        <p>Managers visit an operational area every two weeks and apply one PPE activity on each visit. The activities reinforce that PPE standards apply to everyone, including leaders.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Crews need to see leaders follow PPE standards</li>
+          <li>Violations get corrected more often than compliance gets recognized</li>
+          <li>Crews need the specific injury behind each PPE rule</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Demonstrating PPE standards</li>
+          <li>Recognizing compliance efforts</li>
+          <li>Communicating safety impact</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Leaders put on PPE where crews can see it</li>
+          <li>Correct PPE use recognized by name, task and item</li>
+          <li>Supervisors coached on PPE demonstration and recognition</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="18" font-family="Arial,sans-serif" font-weight="900" font-size="16" fill="#E84D28" letter-spacing="0.3">Prime</text>
+          <text x="54" y="18" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#ffffff" letter-spacing="0.3">Flight</text>
+          <text x="0" y="34" font-family="Arial,sans-serif" font-weight="400" font-size="9" fill="rgba(255,255,255,0.6)" letter-spacing="1.5">AVIATION SERVICES</text>
+        </svg>
+        <span class="industry-tag">Aviation Ground Services<br>United States</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Vehicle Safety</h2>
+        <p>Inappropriate vehicle operation endangers personnel and equipment. Drivers practice five driving habits that protect people and prevent damage to aircraft.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Inappropriate vehicle operation</li>
+          <li>Personnel and equipment endangered</li>
+          <li>Risk of damage to aircraft</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Actively scanning for hazards</li>
+          <li>Following speed limits</li>
+          <li>Keeping careful distance from other vehicles</li>
+          <li>Maintaining hands-free focus</li>
+          <li>Wearing your seatbelt</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Speed limits held when running behind</li>
+          <li>Radio calls made only when stopped</li>
+          <li>Seatbelts worn on every drive, including multi-stop runs</li>
         </ul>
       </div>
     </div>
@@ -352,6 +571,133 @@ body{background:#FDFCFA;color:#1C2A38;font-family:'Sen',sans-serif;-webkit-font-
           <li>Critical vehicle safety systems verified before operation</li>
           <li>Unsafe conditions identified and corrected in the field</li>
           <li>Safety leadership shifts from reactive to proactive</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 160 44" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="14" font-family="Arial,sans-serif" font-weight="400" font-size="9" fill="rgba(255,255,255,0.6)" letter-spacing="1.5">PT</text>
+          <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="14" fill="#ffffff" letter-spacing="0.3">Freeport</text>
+          <text x="0" y="44" font-family="Arial,sans-serif" font-weight="700" font-size="14" fill="#ffffff" letter-spacing="0.3">Indonesia</text>
+        </svg>
+        <span class="industry-tag">Underground Mining<br>Papua, Indonesia</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Verify Active Mucking Barricades</h2>
+        <p>A mucking barricade keeps vehicles out of an active area, and it works only when every part is right. Supervisors check each barricade against the current mucking plan and correct what is off.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>A quick glance replaces a check against the plan</li>
+          <li>Some gaps are easy to miss: a sign facing the wrong way, a light hidden in dust, an expired plan</li>
+          <li>A chain on the ground stops no vehicle</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Checking a standard barricade against the plan</li>
+          <li>Checking harder setups and making the call</li>
+          <li>Logging the full check for a senior supervisor to validate</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Every barricade part checked against the current plan</li>
+          <li>Mismatches named by the exact part</li>
+          <li>Checks documented with a photo and validated</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEREX PANEL -->
+  <div id="panel-terex" class="tab-panel" role="tabpanel">
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 110 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="26" fill="#ffffff" letter-spacing="0.3">TEREX</text>
+        </svg>
+        <span class="industry-tag">Specialty Vehicle<br>Manufacturing</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Build Better PPE Habits with Your Team</h2>
+        <p>PPE rules were in place. Use on the floor was inconsistent. Workers skipped task-specific PPE on quick tasks, and supervisors corrected the same violations again.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Task-specific PPE skipped on quick tasks</li>
+          <li>Corrected violations came back</li>
+          <li>PPE condition not checked every shift</li>
+          <li>Correct PPE use rarely recognized</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Setting and communicating PPE expectations</li>
+          <li>Modeling proper PPE habits</li>
+          <li>Monitoring PPE during shifts</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Task-specific PPE worn on quick tasks</li>
+          <li>Corrections hold and violations do not come back</li>
+          <li>PPE condition checked every shift</li>
+          <li>Correct PPE use recognized regularly</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAINT-GOBAIN PANEL -->
+  <div id="panel-sg" class="tab-panel" role="tabpanel">
+    <div class="panel-header">
+      <div class="logo-block">
+        <svg viewBox="0 0 150 44" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="18" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.3">Saint-Gobain</text>
+          <text x="0" y="36" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#ffffff" letter-spacing="0.3">Abrasives</text>
+        </svg>
+        <span class="industry-tag">Abrasives Manufacturing<br>Travelers Rest</span>
+      </div>
+      <div class="panel-intro">
+        <h2>Catching Corner-Cutting Before It Becomes an Injury</h2>
+        <p>Operators know the safe-lifting rule and lift heavy loads by hand when the pace is high. Floor leaders step in before the lift and coach the operator to a lifting device or a second person.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card card-challenge">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-warn"/></svg> Challenge</div>
+        <ul>
+          <li>Operators know the rule and skip it under pace</li>
+          <li>Loads that look lighter than they are get misjudged</li>
+          <li>Holding the standard can turn into a reprimand</li>
+        </ul>
+      </div>
+      <div class="card card-practices">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-loop"/></svg> Practices</div>
+        <ul>
+          <li>Spotting the moment before a corner is cut</li>
+          <li>Coaching the safe-lifting call</li>
+          <li>Making the coaching stick</li>
+        </ul>
+      </div>
+      <div class="card card-outcomes">
+        <div class="card-label"><svg width="15" height="15"><use href="#ico-trend"/></svg> Outcomes</div>
+        <ul>
+          <li>Heavy lifts caught before they happen</li>
+          <li>A device or a second person used for heavy loads</li>
+          <li>Leaders hold the standard and keep it coaching</li>
         </ul>
       </div>
     </div>
