@@ -10,7 +10,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-
 h1,h2{font-family:"Inter Tight",Inter,sans-serif;margin:0}
 img{display:block;width:100%;height:100%;object-fit:cover}
 .hero{position:relative;height:min(62vh,560px);overflow:hidden}
-.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 0;background:linear-gradient(transparent,rgba(10,18,40,.8));color:#fff}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 0;background:rgba(10,18,40,.6);color:#fff}
 .hero h1{font-weight:300;font-size:clamp(32px,5vw,56px);line-height:1}
 .hero p{margin:8px 0 0;font-size:17px;opacity:.9}
 .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
@@ -32,7 +32,7 @@ ul{margin:0;padding-left:18px}li{margin:3px 0}
 .gal figure{margin:0;position:relative;overflow:hidden;border-radius:4px;aspect-ratio:4/3}
 .gal .wide{grid-column:span 3;aspect-ratio:16/9}
 .gal .third{grid-column:span 2}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:6px 10px;font-size:12px;color:#fff;background:rgba(0,0,0,.55)}
 @media(max-width:700px){.gal .wide,.gal .third{grid-column:span 6}}
 footer{padding:20px 0 36px;color:var(--mute);font-size:12px}
 @media print{.hero{height:340px}section{padding:18px 0;break-inside:avoid}.gal{grid-template-columns:repeat(6,1fr)}}
